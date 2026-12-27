@@ -48,8 +48,8 @@ const photos = [
 
 export default function BORExperiencePage() {
   return (
-    <main className="mx-auto max-w-4xl p-6 sm:p-10 pt-20 sm:pt-24">
-      <BackLink />
+    <main className="case-study">
+      <BackLink href="/experience" />
 
       <div className="mt-8 mb-12">
         <span className="inline-block rounded-full border border-[var(--accent-primary)]/40 bg-[var(--accent-primary)]/15 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--accent-primary-light)] mb-3">

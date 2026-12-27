@@ -7,16 +7,7 @@ export default function ThemeToggle() {
   const [mounted, setMounted] = useState(false);
 
   const applyTheme = useCallback((newTheme: "light" | "dark") => {
-    const root = document.documentElement;
-    if (newTheme === "dark") {
-      root.style.setProperty("--background", "#07060f");
-      root.style.setProperty("--foreground", "#f2f0f8");
-      root.classList.add("dark");
-    } else {
-      root.style.setProperty("--background", "#f4f1fb");
-      root.style.setProperty("--foreground", "#1a1528");
-      root.classList.remove("dark");
-    }
+    document.documentElement.classList.toggle("dark", newTheme === "dark");
   }, []);
 
   useEffect(() => {

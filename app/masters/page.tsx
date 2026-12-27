@@ -1,25 +1,30 @@
 import BackLink from "@/components/BackLink";
 import ExperienceCard from "@/components/ExperienceCard";
 import ScrollAnimations from "@/components/ScrollAnimations";
-import { coursesBySemester } from "@/data/masters";
+import { coursesBySemester, spring2027 } from "@/data/masters";
+
+export const metadata = { title: "Graduate coursework · Alex Benson" };
 
 export default function MastersPage() {
   const semesters = coursesBySemester();
 
   return (
-    <main className="mx-auto max-w-7xl p-6 sm:p-10 pt-20 sm:pt-24">
-      <div className="mb-8 sm:mb-12">
-        <h1 className="font-header text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight mb-2">
-          Masters Portfolio
-        </h1>
-        <p className="text-foreground/80">
-          Courses that count toward the MSEE at Colorado State, including
-          dual-counted BSEE work from the accelerated program — why I took each
-          one, and what I learned.
-        </p>
-      </div>
-
+    <main className="directory">
+      <BackLink />
+      <h1>Graduate coursework<span>.</span></h1>
+      <p className="lead">M.S. in Electrical Engineering · Colorado State University · Expected May 2027</p>
       <div className="space-y-10 sm:space-y-12">
+        <section>
+          <h2 className="font-header text-2xl font-semibold mb-4">Spring 2027</h2>
+          <ul className="divide-y divide-[var(--glass-border)]">
+            {spring2027.map(course => (
+              <li key={course.code} className="py-3 sm:flex">
+                <strong className="block w-36 shrink-0 font-mono text-[var(--accent-primary)]">{course.code}</strong>
+                {course.title}
+              </li>
+            ))}
+          </ul>
+        </section>
         {semesters.map((semester) => (
           <section key={semester.term}>
             <h2 className="font-header text-xl sm:text-2xl font-semibold tracking-tight text-[var(--foreground)] mb-4 sm:mb-6">
@@ -36,9 +41,6 @@ export default function MastersPage() {
         ))}
       </div>
 
-      <div className="mt-10">
-        <BackLink />
-      </div>
     </main>
   );
 }

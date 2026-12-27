@@ -18,8 +18,8 @@ function GlassBlock({
 
 export default function BOR2024ExperiencePage() {
   return (
-    <main className="mx-auto max-w-4xl p-6 sm:p-10 pt-20 sm:pt-24">
-      <BackLink />
+    <main className="case-study">
+      <BackLink href="/experience" />
 
       <div className="mt-8 mb-12">
         <h1 className="font-header text-2xl sm:text-3xl font-bold tracking-tight mb-2">

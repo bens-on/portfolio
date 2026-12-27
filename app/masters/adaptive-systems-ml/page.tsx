@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function AdaptiveSystemsMLPage() {
   return (
-    <main className="mx-auto max-w-4xl p-6 sm:p-10 pt-20 sm:pt-24">
+    <main className="case-study">
       <BackLink href="/masters" />
 
       <div className="mt-8 mb-12">

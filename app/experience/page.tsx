@@ -1,14 +1,14 @@
 import BackLink from "@/components/BackLink";
-import ExperienceCard, { Experience } from "@/components/ExperienceCard";
-import ScrollAnimations from "@/components/ScrollAnimations";
+import type { Experience } from "@/components/ExperienceCard";
+import Link from "next/link";
 
-const experiences: Experience[] = [
+const experiences: (Experience & { href: string })[] = [
   {
     title: "Bureau of Reclamation, DOI",
     company: "Electrical Engineering Intern",
     duration: "May 2026 – Present",
     description:
-      "Building QNX drivers for NI PCIe DAQ hardware on an SEL-3355 digital exciter platform, plus the plant HMI that will deploy across western U.S. hydropower plants.",
+      "Building QNX drivers for NI PCIe DAQ hardware on an SEL-3355 digital exciter platform, plus an operator interface for western U.S. hydropower plants.",
     skills: ["QNX RTOS", "Driver Development", "HMI", "DAQ"],
     imageSrc: "/projects/BOR-main.jpeg",
     href: "/experience/bor",
@@ -78,31 +78,26 @@ const experiences: Experience[] = [
   },
 ];
 
+export const metadata = { title: "Experience · Alex Benson" };
+
 export default function ExperiencePage() {
   return (
-    <main className="mx-auto max-w-7xl p-6 sm:p-10 pt-20 sm:pt-24">
-      <div className="mb-8 sm:mb-12">
-        <h1 className="font-header text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight mb-2">
-          Experience
-        </h1>
-        <p className="text-foreground/80">
-          Professional roles, internships, and research positions.
-        </p>
-      </div>
-
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-        {experiences.map((e, index) => (
-          <ScrollAnimations
-            key={`${e.title}-${e.company}-${e.duration}`}
-            delay={index * 80}
-          >
-            <ExperienceCard {...e} />
-          </ScrollAnimations>
+    <main className="directory">
+      <BackLink />
+      <h1>Experience<span>.</span></h1>
+      <p className="lead">From testing aerospace hardware to writing real-time firmware for hydropower plants.</p>
+      <div className="role-list">
+        {experiences.map(role => (
+          <Link key={role.href} href={role.href} className="role">
+            <div className="eyebrow">{role.duration}</div>
+            <div>
+              <h2>{role.company}</h2>
+              <strong>{role.title}</strong>
+              <p>{role.description}</p>
+            </div>
+            <span aria-hidden>↗</span>
+          </Link>
         ))}
-      </div>
-
-      <div className="mt-10">
-        <BackLink />
       </div>
     </main>
   );

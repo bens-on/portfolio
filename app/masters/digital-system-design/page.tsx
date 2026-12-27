@@ -1,92 +1,28 @@
 import BackLink from "@/components/BackLink";
-import CourseBanner from "@/components/CourseBanner";
+import ResultChart from "@/components/ResultChart";
+
+export const metadata = { title: "Digital System Design · Alex Benson" };
 
 export default function DigitalSystemDesignPage() {
   return (
-    <main className="mx-auto max-w-4xl p-6 sm:p-10 pt-20 sm:pt-24">
+    <main className="case-study">
       <BackLink href="/masters" />
-
-      <div className="mt-8 mb-12">
-        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-2">
-          Digital System Design
-        </h1>
-        <h2 className="text-xl font-semibold text-foreground/80 mb-1">
-          ECE451 / ECE450 · Colorado State University
-        </h2>
-        <p className="text-foreground/60 mb-4">Fall 2026 | Fort Collins, CO</p>
-
-        <CourseBanner motif="fpga" className="mb-8" />
+      <div className="course-intro">
+        <div className="eyebrow">ECE 451 / 450 · Fall 2026 · Colorado State University</div>
+        <h1>Digital System Design</h1>
+        <h2>A two-stage multiply-accumulate circuit in 180 nm CMOS</h2>
+        <p>My first simulation showed a clean input clock, but every register read zero. I traced the clock through the distribution network and found that its amplitude dropped under load.</p>
       </div>
-
-      <section className="mb-12">
-        <h3 className="text-xl font-semibold mb-4">Why I took it</h3>
-        <p className="text-foreground/80 leading-relaxed">
-          I was a learning assistant for ECE102. This is the course that
-          turns that digital-logic background into a full design flow:
-          describe the hardware in Verilog, map it to gates, and load it
-          onto an FPGA in the ECE450 lab. The MSEE is embedded systems; I
-          wanted a semester where the datapath and the control logic are
-          something I built, not something I only talk to from firmware.
-        </p>
+      <section>
+        <h3>Following the data through the pipeline</h3>
+        <p>I designed an 8-bit signed multiplier and a 16-bit accumulator in Cadence. I probed both clock phases before and after buffering, then checked each registered input against the combinational and registered products. That separated capture failures from arithmetic errors.</p>
+        <p>I applied five operand pairs on consecutive cycles and timed the inputs in clock periods so I could repeat the test at nine frequencies. At 250 MHz the final product was −216. One cycle later the accumulator moved from −650 to −866, matching the expected hexadecimal value of 0xFC9E.</p>
       </section>
-
-      <section className="mb-12">
-        <h3 className="text-xl font-semibold mb-6">What I&apos;m learning</h3>
-        <div className="space-y-6">
-          <div className="glass-panel rounded-xl p-5 sm:p-6">
-            <h4 className="font-semibold mb-2">Verilog and the design flow</h4>
-            <p className="text-foreground/80">
-              Behavioral HDL for combinational and sequential systems,
-              then the rest of the path: gate-level mapping, simulation,
-              and verification on an FPGA — software description down to
-              a chip you can debug.
-            </p>
-          </div>
-
-          <div className="glass-panel rounded-xl p-5 sm:p-6">
-            <h4 className="font-semibold mb-2">
-              Combinational and sequential machines
-            </h4>
-            <p className="text-foreground/80">
-              Combinational logic, then state-machine design and
-              optimization, and the sequential circuits that show up once
-              you leave a single truth table.
-            </p>
-          </div>
-
-          <div className="glass-panel rounded-xl p-5 sm:p-6">
-            <h4 className="font-semibold mb-2">
-              Datapath, control, and PLDs
-            </h4>
-            <p className="text-foreground/80">
-              Arithmetic logic, datapath and control, and implementing
-              combinational logic on programmable devices — the split
-              between the path that moves data and the logic that steers
-              it.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="mb-12">
-        <h3 className="text-xl font-semibold mb-4">Topics</h3>
-        <div className="flex flex-wrap gap-3">
-          {[
-            "Verilog",
-            "FPGA",
-            "Combinational Logic",
-            "State Machines",
-            "Datapath",
-            "PLDs",
-          ].map((topic) => (
-            <span
-              key={topic}
-              className="px-3 py-1 bg-foreground/10 text-foreground/80 rounded-full text-sm border border-foreground/20"
-            >
-              {topic}
-            </span>
-          ))}
-        </div>
+      <ResultChart caption="Simulated average supply power · 1.8 V" unit="mW"
+        rows={[["150 MHz", 3.576], ["175 MHz", 4.168], ["200 MHz", 4.759], ["225 MHz", 5.359], ["250 MHz", 5.938]]} />
+      <section>
+        <h3>What the higher clock rate bought</h3>
+        <p>Throughput rose 66.7% while average power rose 66.1% over the same five inputs. The faster design did more operations per second at nearly the same energy per cycle.</p>
       </section>
     </main>
   );

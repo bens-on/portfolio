@@ -3,8 +3,8 @@ import Image from "next/image";
 
 export default function CSUResearchExperiencePage() {
   return (
-    <main className="mx-auto max-w-4xl p-6 sm:p-10 pt-20 sm:pt-24">
-      <BackLink />
+    <main className="case-study">
+      <BackLink href="/experience" />
       
       {/* Header */}
       <div className="mt-8 mb-12">

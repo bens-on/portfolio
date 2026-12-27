@@ -4,6 +4,14 @@ export type MastersCourse = Experience & {
   semester: string;
 };
 
+export const spring2027 = [
+  { code: "ECE 520", title: "Optimization Methods, Control and Communication" },
+  { code: "ECE 548", title: "Microwave Theory and Component Design" },
+  { code: "ECE 581C5", title: "Model Predictive Control" },
+  { code: "ENGR 525", title: "Intellectual Property and Invention Systems" },
+  { code: "GRAD 570", title: "Onboarding and Beyond" },
+];
+
 export const mastersCourses: MastersCourse[] = [
   {
     title: "Digital System Design",
@@ -11,11 +19,10 @@ export const mastersCourses: MastersCourse[] = [
     duration: "Fall 2026",
     semester: "Fall 2026",
     description:
-      "ECE451/450: Verilog-to-FPGA digital design — combinational and sequential logic, datapath and control, with labs that map HDL onto hardware.",
-    skills: ["Verilog", "FPGA", "Sequential Logic", "Datapath"],
+      "ECE 451 / 450 · I traced a clock distribution fault in a signed multiply-accumulate circuit and verified its output from 150 to 250 MHz.",
+    skills: ["Cadence", "CMOS", "Circuit simulation"],
     motif: "fpga",
     href: "/masters/digital-system-design",
-    current: true,
   },
   {
     title: "Applied AI for Power and Energy",
@@ -23,11 +30,10 @@ export const mastersCourses: MastersCourse[] = [
     duration: "Fall 2026",
     semester: "Fall 2026",
     description:
-      "ECE480A9: AI methods paired with grid problems — forecasting, fault detection, state estimation, and frequency control.",
-    skills: ["Time-Series ML", "Forecasting", "Power Systems", "RL"],
+      "ECE 480A9 · I compared learned and conventional solar inverter controls on a simulated twelve-house feeder.",
+    skills: ["OpenDSS", "Power systems", "Reinforcement learning"],
     motif: "power-ai",
     href: "/masters/applied-ai-power-energy",
-    current: true,
   },
   {
     title: "Nonlinear Control Systems",
@@ -35,11 +41,10 @@ export const mastersCourses: MastersCourse[] = [
     duration: "Fall 2026",
     semester: "Fall 2026",
     description:
-      "ECE611: stability and feedback design for nonlinear systems — Lyapunov, phase portraits, and controllers beyond linearization.",
-    skills: ["Lyapunov", "Phase Portraits", "Feedback Linearization", "Stability"],
+      "ECE 611 · I compared controllers for a magnetically suspended ball and a DC motor under changing loads.",
+    skills: ["Simulink", "Feedback linearization", "Stability"],
     motif: "nonlinear",
     href: "/masters/nonlinear-control",
-    current: true,
   },
   {
     title: "Adaptive Systems & Machine Learning",
@@ -97,10 +102,6 @@ export const mastersCourses: MastersCourse[] = [
     href: "/masters/electrical-power-engineering",
   },
 ];
-
-export const currentMastersCourses = mastersCourses.filter(
-  (course) => course.current,
-);
 
 export function coursesBySemester(): { term: string; courses: MastersCourse[] }[] {
   const terms: string[] = [];

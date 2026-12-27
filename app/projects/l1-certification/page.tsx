@@ -5,8 +5,8 @@ import Image from "next/image";
 
 export default function L1CertificationPage() {
   return (
-    <main className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-10 py-6 sm:py-10 pt-20 sm:pt-24">
-      <BackLink />
+    <main className="case-study">
+      <BackLink href="/#projects" />
       
       {/* Header */}
       <div className="mt-8 mb-12">

@@ -5,8 +5,8 @@ import Image from "next/image";
 
 export default function USLIPage() {
   return (
-    <main className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-10 py-6 sm:py-10 pt-20 sm:pt-24">
-      <BackLink />
+    <main className="case-study">
+      <BackLink href="/#projects" />
       
       {/* Header */}
       <div className="mt-8 mb-12">
@@ -449,12 +449,6 @@ export default function USLIPage() {
               <p className="text-sm text-foreground/60 text-center">Payload internals under testing.</p>
             </div>
           </div>
-
-          {/* Custom PCB Design */}
-          <h5 className="text-base font-medium mb-3 text-foreground/85">Custom PCB Design</h5>
-          <div className="rounded-lg border border-dashed border-foreground/20 bg-foreground/5 p-8 flex flex-col items-center justify-center text-center">
-            <p className="text-foreground/50 text-sm">Coming soon — custom PCB designed for the MOLEA payload system.</p>
-          </div>
         </div>
       </section>
 
@@ -467,7 +461,7 @@ export default function USLIPage() {
         </p>
         <div className="flex flex-wrap gap-3">
           <a 
-            href="mailto:alexander.benson@me.com?subject=Question about USLI Project" 
+            href="mailto:alexander.benson@me.com?subject=Question%20about%20USLI%20Project" 
             className="inline-flex items-center gap-2 px-4 py-2 bg-foreground text-background rounded-lg hover:bg-foreground/90 transition-colors"
           >
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
