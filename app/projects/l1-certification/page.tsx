@@ -66,17 +66,15 @@ export default function L1CertificationPage() {
         <div className="flex justify-center">
           <div className="inline-block bg-gradient-to-br from-foreground/10 to-foreground/5 rounded-lg border border-foreground/10 overflow-hidden max-w-2xl w-full">
             <video
-              className="block w-full h-auto m-0 p-0"
-              autoPlay
-              loop
+              className="block w-full max-h-[75vh]"
+              controls
               muted
               playsInline
-              preload="auto"
-              style={{ display: 'block' }}
+              preload="metadata"
+              aria-label="Level 1 certification rocket launch"
             >
-              <source src="/rocket_launch/me_L1.mov" type="video/quicktime" />
-              <source src="/rocket_launch/me_L1.mov" type="video/mp4" />
-              Your browser does not support the video tag.
+              <source src="/rocket_launch/me_L1.mp4" type="video/mp4" />
+              <a href="/rocket_launch/me_L1.mp4">Download launch video</a>
             </video>
           </div>
         </div>

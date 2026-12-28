@@ -461,7 +461,7 @@ export default function USLIPage() {
         </p>
         <div className="flex flex-wrap gap-3">
           <a 
-            href="mailto:alexander.benson@me.com?subject=Question%20about%20USLI%20Project" 
+            href="mailto:alexander.benson@me.com?subject=Question%20about%20USLI%20Project"
             className="inline-flex items-center gap-2 px-4 py-2 bg-foreground text-background rounded-lg hover:bg-foreground/90 transition-colors"
           >
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
