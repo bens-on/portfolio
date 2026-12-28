@@ -297,10 +297,15 @@ a:hover .glass-card { border-color: var(--accent-primary); }
 @media (prefers-reduced-motion: reduce) {
   .stack article { transition: none; }
 }
-@media (max-width: 800px) {
+@media (max-width: 940px) {
   .masthead { flex-wrap: wrap; gap: 6px; padding: 12px 0; }
   .masthead nav { order: 3; width: 100%; justify-content: space-between; gap: 6px; font-size: clamp(11px, 3.25vw, 15px); }
   .masthead nav a { padding: 10px 0; }
+}
+@media (max-width: 380px) {
+  .masthead nav { display: grid; grid-template-columns: repeat(3, 1fr); font-size: 14px; text-align: center; }
+}
+@media (max-width: 800px) {
   .intro, .overview { display: block; }
   .intro { padding: 38px 0; }
   .portfolio h1 { font-size: 15vw; }

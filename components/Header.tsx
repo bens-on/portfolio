@@ -10,6 +10,7 @@ export default function Header() {
         <Link href="/#work">Work</Link>
         <Link href="/experience">Experience</Link>
         <Link href="/masters">Coursework</Link>
+        <Link href="/about">About</Link>
         <Link href="/contact">Contact</Link>
         <Link href="/resume">Résumé <Arrow /></Link>
       </nav>

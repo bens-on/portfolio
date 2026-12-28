@@ -14,7 +14,7 @@ export default function ContactPage() {
           <div className="eyebrow">Open to work · Chicago, IL</div>
           <h2>Open to relocation worldwide</h2>
           <p>I’m looking for electrical engineering roles in embedded systems, controls or RF. I love leading technical teams and working directly with clients.</p>
-          <p>I’m finishing my M.S. in Electrical Engineering at Colorado State University and expect to graduate in May 2027. I speak French and Chinese.</p>
+          <p>I’m finishing my M.S. in Electrical Engineering at Colorado State University and expect to graduate in May 2027. I speak English and French, and I’m learning Chinese.</p>
           <a className="action" href="mailto:alexander.benson@me.com">Email me <Arrow /></a>
         </section>
         <section>

@@ -14,8 +14,9 @@ export default function Home() {
           <p>I design measurement systems, write firmware for hydropower controls and build flight hardware. I’m finishing my M.S. in Electrical Engineering at Colorado State University and expect to graduate in May 2027.</p>
           <p>I love leading technical teams. I especially enjoy working directly with clients to figure out what they need and what we should build together.</p>
           <div className="row">
+            <span><em aria-hidden>EN</em> English</span>
             <span><em aria-hidden>FR</em> French</span>
-            <span><em aria-hidden>中文</em> Chinese</span>
+            <span><em aria-hidden>中文</em> Chinese (learning)</span>
             <span>Open to relocation worldwide</span>
           </div>
           <div className="row">
