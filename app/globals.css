@@ -276,15 +276,22 @@ a:hover .glass-card { border-color: var(--accent-primary); }
   margin-right: auto;
 }
 .controls button {
-  border: 1px solid #aaa99e;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--foreground) 36%, transparent);
   border-radius: 50%;
   background: transparent;
   flex: 0 0 44px;
   height: 44px;
-  font-size: 21px;
 }
-.controls button:first-of-type {
-  font-size: 14px;
+.controls button svg {
+  width: 20px;
+  height: 20px;
+}
+.controls button:hover, .controls button:focus-visible {
+  color: var(--accent-primary);
+  border-color: currentColor;
+  background: var(--glass-bg);
 }
 .stack article a:focus-visible { outline-color: white; }
 @media (prefers-reduced-motion: reduce) {

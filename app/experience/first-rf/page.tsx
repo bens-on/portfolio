@@ -45,9 +45,13 @@ export default function FirstRFExperiencePage() {
         <h3 className="font-header text-xl font-semibold mb-4">Overview</h3>
         <div className="glass-panel rounded-2xl p-5 sm:p-6">
           <p className="relative z-10 text-foreground/80 leading-relaxed">
-            At FIRST RF I contributed to embedded systems for a half-duplex phased
-            array enabling land and maritime connectivity. The role bridged RF
-            hardware, multilayer PCB design, and firmware on Zephyr RTOS.
+            I worked on phased-array electronics, designing RF boards and writing
+            firmware for Zephyr RTOS.
+          </p>
+          <p className="mt-4 border-l-2 border-[var(--accent-primary)] pl-4">
+            I signed a nondisclosure agreement (NDA) with FIRST RF, so I can
+            discuss my role and the tools I used but can’t share proprietary
+            design details.
           </p>
         </div>
       </section>

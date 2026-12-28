@@ -7,8 +7,8 @@ import { useEffect, useRef, useState } from "react";
 const slides = [
   {
     label: "Bureau of Reclamation",
-    title: "Hydropower controls",
-    description: "I write real-time QNX drivers for the hardware that measures generator signals.",
+    title: "Frequency analyzer",
+    description: "I’m designing a frequency analyzer. Last summer, I worked on a digital excitation system controller.",
     photo: "/projects/bor-2026/hooverGenerators.png",
     href: "/experience/bor",
   },
@@ -110,10 +110,29 @@ export default function ProjectDeck() {
           Selected work / 0{index + 1} — 0{slides.length}
           <span className="sr-only">{slides[index].title}</span>
         </small>
-        <button aria-label={playing ? "Pause rotation" : "Start rotation"}
-          onClick={() => setPlaying(!playing)}>{playing ? "Ⅱ" : "▶"}</button>
-        <button aria-label="Previous project" onClick={() => step(-1)}>←</button>
-        <button aria-label="Next project" onClick={() => step(1)}>→</button>
+        <button
+          type="button"
+          aria-label={playing ? "Pause rotation" : "Start rotation"}
+          onClick={() => setPlaying(!playing)}
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+            {playing ? (
+              <path d="M6 5h4v14H6zM14 5h4v14h-4z" />
+            ) : (
+              <path d="M7 4.5 19 12 7 19.5z" />
+            )}
+          </svg>
+        </button>
+        <button type="button" aria-label="Previous project" onClick={() => step(-1)}>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <path d="M20 12H4m7-7-7 7 7 7" />
+          </svg>
+        </button>
+        <button type="button" aria-label="Next project" onClick={() => step(1)}>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <path d="M4 12h16m-7-7 7 7-7 7" />
+          </svg>
+        </button>
       </div>
     </section>
   );

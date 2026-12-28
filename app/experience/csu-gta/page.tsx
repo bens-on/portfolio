@@ -27,9 +27,8 @@ export default function CSUGTAExperiencePage() {
       <section className="mb-12">
         <h3 className="text-xl font-semibold mb-4">Overview</h3>
         <p className="text-foreground/80 leading-relaxed">
-          Serving as a Graduate Teaching Assistant for CSU&apos;s ECE205 Analog Circuits
-          course, leading lab instruction and supporting students through circuit
-          analysis and lab work.
+          I work 25 hours a week as a graduate teaching assistant for ECE 205
+          Analog Circuits. I lead three lab sections and hold weekly office hours.
         </p>
       </section>
 

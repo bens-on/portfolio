@@ -59,10 +59,14 @@ export default function BORExperiencePage() {
           Bureau of Reclamation, U.S. Department of the Interior
         </h1>
         <h2 className="text-xl font-semibold text-foreground/80 mb-1">
-          Electrical Engineering Intern – Power Systems Analysis &amp; Control
+          Electrical Engineering Intern – Power System Analysis &amp; Control
         </h2>
         <p className="text-foreground/60 mb-4">May 2026 – Present | Lakewood, CO</p>
 
+        <div className="mb-8 mt-8">
+          <div className="eyebrow">Current project</div>
+          <h2 className="mt-2">Frequency analyzer design</h2>
+        </div>
         <div className="relative w-full aspect-[16/10] max-h-[28rem] rounded-2xl overflow-hidden mb-8 border border-[var(--glass-border)]">
           <Image
             src="/projects/bor-2026/hooverIntakeTowers.png"
@@ -76,32 +80,13 @@ export default function BORExperiencePage() {
       </div>
 
       <section className="mb-12">
-        <h3 className="font-header text-xl font-semibold mb-4">Overview</h3>
-        <div className="glass-panel rounded-2xl p-5 sm:p-6 space-y-4">
-          <p className="relative z-10 text-foreground/80 leading-relaxed">
-            In the Power System Analysis &amp; Control group, I work on the
-            embedded software stack for a digital excitation system that will
-            run in hydropower plants across the western United States. The
-            controller targets an industrial computer running a custom QNX image
-            and it must talk reliably to multifunction DAQ hardware in the field
-            and in the lab.
-          </p>
-          <p className="relative z-10 text-foreground/80 leading-relaxed">
-            A core piece of that work is the custom QNX driver I built for the
-            NI PCIe 6353 (and some other boards) so the Target machine can
-            interface with the DAQ path used by the digital exciter. Controller
-            code is compiled and deployed to the target, where resource managers
-            handle I/O, networking, logging, and an embedded Simulink exciter
-            simulation. On top of that stack I designed an HMI client that
-            consumes the live TCP stream, including multiple processes that
-            operators will use once the system is deployed to plants across the
-            West.
-          </p>
-        </div>
-      </section>
-
-      <section className="mb-12">
-        <h3 className="font-header text-xl font-semibold mb-6">Key Contributions</h3>
+        <div className="eyebrow mb-2">Summer 2026</div>
+        <h3>Digital excitation system controller</h3>
+        <p className="mb-6 text-foreground/80">
+          I worked on the controller for a hydropower plant’s digital excitation
+          system, from the QNX drivers that read the hardware to the interface
+          plant operators use to monitor it.
+        </p>
         <div className="space-y-4">
           <GlassBlock title="NI PCIe DAQ QNX Drivers">
             Built QNX RTOS device drivers for the NI PCIe-6353 and NI PCIe-6259
@@ -110,7 +95,7 @@ export default function BORExperiencePage() {
             PCIe memory interfaces.
           </GlassBlock>
           <GlassBlock title="Digital Exciter Platform">
-            Contribute to digital excitation system controller software and
+            Contributed to digital excitation system controller software and
             custom QNX images for multiple industrial targets—the SEL-3355 plus
             three other machines—including resource managers for TCP, board I/O,
             logging, and an embedded Simulink exciter harness used for
@@ -118,11 +103,10 @@ export default function BORExperiencePage() {
           </GlassBlock>
           <GlassBlock title="HMI Design">
             Designed the plant HMI in Visual Basic as a TCP client to the
-            controller stream, and implemented multiple HMI processes that will
-            ship with the system to western U.S. power plants.
+            controller stream and implemented the processes behind the operator interface.
           </GlassBlock>
           <GlassBlock title="Hardware-in-the-Loop Validation">
-            Support HIL testing for digital controller exciter model
+            Supported HIL testing for digital controller exciter model
             validation—exercising the real-time stack against lab hardware
             before field deployment.
           </GlassBlock>

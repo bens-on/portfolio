@@ -10,7 +10,7 @@ export default function Home() {
           <div className="tag">● Open to work &nbsp; / &nbsp; Chicago, IL</div>
           <h1>Alex<br /><span>Benson</span></h1>
           <h2>Electrical engineer</h2>
-          <p>I write firmware for hydropower controls and build flight hardware. I’m finishing my M.S. in Electrical Engineering at Colorado State University and expect to graduate in May 2027.</p>
+          <p>I design measurement systems, write firmware for hydropower controls and build flight hardware. I’m finishing my M.S. in Electrical Engineering at Colorado State University and expect to graduate in May 2027.</p>
           <p>I love leading technical teams. I especially enjoy working directly with clients to figure out what they need and what we should build together.</p>
           <div className="row">
             <span><em aria-hidden>FR</em> French</span>
@@ -28,7 +28,7 @@ export default function Home() {
         <section id="experience">
           <small className="tag">Current work</small>
           <h2>Engineering &amp; teaching</h2>
-          <p>At the Bureau of Reclamation, I write QNX drivers for data acquisition hardware. At Colorado State, I lead three analog circuits labs.</p>
+          <p>I’m designing a frequency analyzer at the U.S. Bureau of Reclamation. At Colorado State, I work 25 hours a week as a graduate teaching assistant, leading three analog circuits labs.</p>
           <Link href="/experience">All experience ↗</Link>
         </section>
         <section id="masters">

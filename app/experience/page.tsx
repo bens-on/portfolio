@@ -8,7 +8,7 @@ const experiences: (Experience & { href: string })[] = [
     company: "Electrical Engineering Intern",
     duration: "May 2026 – Present",
     description:
-      "Building QNX drivers for NI PCIe DAQ hardware on an SEL-3355 digital exciter platform, plus an operator interface for western U.S. hydropower plants.",
+      "I’m designing a frequency analyzer. In summer 2026, I worked on a digital excitation system controller for hydropower plants.",
     skills: ["QNX RTOS", "Driver Development", "HMI", "DAQ"],
     imageSrc: "/projects/BOR-main.jpeg",
     href: "/experience/bor",
@@ -19,7 +19,7 @@ const experiences: (Experience & { href: string })[] = [
     company: "Graduate Teaching Assistant",
     duration: "Aug 2026 – Present",
     description:
-      "Lead three ECE205 Analog Circuits lab sections, host weekly office hours, and support students through circuit analysis and lab work.",
+      "I work 25 hours a week leading three ECE 205 Analog Circuits lab sections, holding office hours and helping students troubleshoot circuits.",
     skills: ["Analog Circuits", "Lab Instruction", "Teaching"],
     imageSrc: "/projects/CSU-main.jpeg",
     href: "/experience/csu-gta",
@@ -30,7 +30,7 @@ const experiences: (Experience & { href: string })[] = [
     company: "Embedded Systems Engineering Intern",
     duration: "May 2025 – Aug 2025",
     description:
-      "Co-developed a half-duplex phased array for land and maritime connectivity—Altium RF PCB design, Zephyr SPI drivers, and S-parameter validation automation.",
+      "I designed RF boards, wrote embedded drivers and automated component testing. I signed a nondisclosure agreement (NDA), so I keep project details general.",
     skills: ["Zephyr RTOS", "Altium", "Phased Arrays", "RF Validation"],
     imageSrc: "/projects/FRF-main.jpeg",
     imageContain: true,
