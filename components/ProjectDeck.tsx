@@ -1,5 +1,6 @@
 "use client";
 
+import Arrow from "@/components/Arrow";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -100,7 +101,7 @@ export default function ProjectDeck() {
               <small>{slide.label}</small>
               <h2>{slide.title}</h2>
               {slide.description}
-              <Link href={slide.href} draggable={false} aria-label={`Explore ${slide.title}`}>Explore work ↗</Link>
+              <Link href={slide.href} draggable={false} aria-label={`Explore ${slide.title}`}>Explore work <Arrow /></Link>
             </div>
           </article>
         ))}
@@ -124,14 +125,10 @@ export default function ProjectDeck() {
           </svg>
         </button>
         <button type="button" aria-label="Previous project" onClick={() => step(-1)}>
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <path d="M20 12H4m7-7-7 7 7 7" />
-          </svg>
+          <Arrow direction="left" />
         </button>
         <button type="button" aria-label="Next project" onClick={() => step(1)}>
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <path d="M4 12h16m-7-7 7 7-7 7" />
-          </svg>
+          <Arrow direction="right" />
         </button>
       </div>
     </section>

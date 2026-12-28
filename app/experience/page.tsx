@@ -1,3 +1,4 @@
+import Arrow from "@/components/Arrow";
 import BackLink from "@/components/BackLink";
 import type { Experience } from "@/components/ExperienceCard";
 import Link from "next/link";
@@ -95,7 +96,7 @@ export default function ExperiencePage() {
               <strong>{role.title}</strong>
               <p>{role.description}</p>
             </div>
-            <span aria-hidden>↗</span>
+            <span aria-hidden><Arrow /></span>
           </Link>
         ))}
       </div>

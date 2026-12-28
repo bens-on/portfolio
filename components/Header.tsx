@@ -1,3 +1,4 @@
+import Arrow from "@/components/Arrow";
 import Link from "next/link";
 import ThemeToggle from "./ThemeToggle";
 
@@ -10,7 +11,7 @@ export default function Header() {
         <Link href="/experience">Experience</Link>
         <Link href="/masters">Coursework</Link>
         <Link href="/contact">Contact</Link>
-        <Link href="/resume">Résumé ↗</Link>
+        <Link href="/resume">Résumé <Arrow /></Link>
       </nav>
       <ThemeToggle />
     </header>
